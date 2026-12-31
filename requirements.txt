@@ -4,5 +4,5 @@
 #
 #    pip-compile --no-emit-index-url --no-emit-trusted-host --no-index requirements.in
 #
-pygame-ce==2.5.8
+pygame-ce==2.5.9
     # via -r requirements.in
